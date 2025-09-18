@@ -108,7 +108,7 @@ def resolve(domain, qtype="A"):
 # Example usage
 # ==============================
 if __name__ == "__main__":
-    domain = "www.cs.stanford.edu"
+    domain = "example.com"
     answer, hops = resolve(domain, "A")
     
     print("\n=== Resolution Result ===")
@@ -121,3 +121,4 @@ if __name__ == "__main__":
     print("\n=== Hop Sequence ===")
     for i, hop in enumerate(hops, 1):
         print(f"{i}. {hop}")
+
